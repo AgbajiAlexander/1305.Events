@@ -1,0 +1,8 @@
+# Ignore client response spreadsheets containing personal contact details
+*.xlsx
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
